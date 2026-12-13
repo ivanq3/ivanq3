@@ -1,8 +1,4 @@
-- 👋 Hi, I’m @ivanq3
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning reactJS
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+follow the white-rabbit
 
 <!---
 ivanq3/ivanq3 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
